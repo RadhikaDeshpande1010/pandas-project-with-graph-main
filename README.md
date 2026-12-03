@@ -1,17 +1,17 @@
 <div align="center">
 
-# Pandas Analytics Projects with Data Visualization
+# Pandas DataFrame & Graph Projects
 
-### Industry-Focused Exploratory Data Analysis with Pandas, Matplotlib and Seaborn
+### Industry-Focused Data Analysis with Pandas and Matplotlib
 
-A portfolio of ten data analysis projects that use pandas to clean, transform and analyze real-world business data, and present the findings through clear visualizations.
+A portfolio of ten analytics projects in Jupyter Notebooks. Each one answers **30 business scenarios** using a pandas DataFrame analysis and a matching Matplotlib graph.
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-Numerical-013243?logo=numpy&logoColor=white)](https://numpy.org/)
 [![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557C)](https://matplotlib.org/)
-[![Seaborn](https://img.shields.io/badge/Seaborn-Statistical%20Plots-4C72B0)](https://seaborn.pydata.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Last Commit](https://img.shields.io/github/last-commit/RadhikaDeshpande1010/pandas-project-with-graph-main)](https://github.com/RadhikaDeshpande1010/pandas-project-with-graph-main/commits/master)
 
 </div>
 
@@ -22,8 +22,8 @@ A portfolio of ten data analysis projects that use pandas to clean, transform an
 - [Overview](#overview)
 - [Key Features](#key-features)
 - [Projects](#projects)
+- [The 30 Business Scenarios](#the-30-business-scenarios)
 - [Core Concepts Demonstrated](#core-concepts-demonstrated)
-- [Visualizations](#visualizations)
 - [Sample Code](#sample-code)
 - [Tech Stack](#tech-stack)
 - [Getting Started](#getting-started)
@@ -39,13 +39,15 @@ A portfolio of ten data analysis projects that use pandas to clean, transform an
 
 ## Overview
 
-**Pandas Analytics Projects with Data Visualization** is a collection of end-to-end exploratory data analysis (EDA) case studies. Each project takes on a different industry, uses **pandas** to prepare and analyze the data, and communicates the results through **charts and graphs**, turning raw data into insights that are easy to understand.
+**Pandas DataFrame & Graph Projects** is a collection of exploratory data analysis case studies covering ten industries. Each project works with two related CSV datasets and goes through **30 structured business scenarios**, from data quality checks and aggregations to joins, trends, correlations and a final business report.
+
+**Every scenario pairs a pandas computation with a graph**, so each result can be read as a table and seen as a chart.
 
 The repository is intended for:
 
-- **Data analytics learners** who want practical experience with pandas and data visualization
-- **Job seekers** building a portfolio for data analyst and data science roles
-- **Practitioners** looking for reference implementations of common EDA patterns
+- **Data analytics learners** who want structured, repeatable practice with pandas
+- **Job seekers** preparing for data analyst interviews and building a portfolio
+- **Practitioners** looking for a reference set of common pandas analysis patterns
 
 ---
 
@@ -53,98 +55,133 @@ The repository is intended for:
 
 | Feature | Description |
 |---|---|
-| **Domain diversity** | Ten projects covering ten distinct industries |
-| **End-to-end analysis** | Each project covers loading, cleaning, analysis and visualization |
-| **Visual storytelling** | Findings are presented through charts, not only tables |
-| **Business-oriented** | Each project answers real analytical questions, such as trends, comparisons, distributions and correlations |
-| **Self-contained modules** | Each project lives in its own folder and can be run on its own |
+| **10 industries** | Agriculture, automotive, cinema, education, energy, healthcare, hospitality, manufacturing, real estate and travel |
+| **300 scenarios** | 30 business questions per project, each solved in pandas |
+| **Analysis plus graph** | Every scenario produces both a result and a Matplotlib visualization |
+| **Multi-table analysis** | Each project joins two related datasets with inner and left joins |
+| **Consistent structure** | The same 30-scenario framework in every domain makes the projects easy to compare and review |
 
 ---
 
 ## Projects
 
-| No. | Project | Domain | Example Analytical Focus |
-|:---:|---------|--------|--------------------------|
-| 01 | [Agriculture Analytics](pandas-project-with-graph-main/Agriculture_Analytics) | Agriculture | Crop yield by region, seasonal production trends |
-| 02 | [Automotive Analytics](pandas-project-with-graph-main/Automotive_Analytics) | Automotive | Sales by brand and model, price distribution, fuel type comparison |
-| 03 | [Cinema Analytics](pandas-project-with-graph-main/Cinema_Analytics) | Media & Entertainment | Box office trends, genre popularity, ratings vs revenue |
-| 04 | [Education Analytics](pandas-project-with-graph-main/Education_Analytics) | Education | Student performance, score distribution, enrollment patterns |
-| 05 | [Energy Analytics](pandas-project-with-graph-main/Energy_Analytics) | Energy & Utilities | Consumption trends, peak usage, energy source mix |
-| 06 | [Healthcare Analytics](pandas-project-with-graph-main/Healthcare_Analytics) | Healthcare | Patient demographics, diagnosis distribution, treatment costs |
-| 07 | [Hospitality Analytics](pandas-project-with-graph-main/Hospitality_Analytics) | Hospitality | Occupancy rates, booking trends, revenue by room type |
-| 08 | [Manufacturing Analytics](pandas-project-with-graph-main/Manufacturing_Analytics) | Manufacturing | Production output, defect rates, machine efficiency |
-| 09 | [Real Estate Analytics](pandas-project-with-graph-main/Real_Estate_Analytics) | Real Estate | Property prices by location, price vs area, market trends |
-| 10 | [Travel Analytics](pandas-project-with-graph-main/Travel_Analytics) | Travel & Tourism | Popular destinations, seasonal travel patterns, booking behavior |
+| No. | Project | Domain |
+|:---:|---------|--------|
+| 01 | [Agriculture Analytics](pandas-project-with-graph-main/Agriculture_Analytics) | Agriculture |
+| 02 | [Automotive Analytics](pandas-project-with-graph-main/Automotive_Analytics) | Automotive |
+| 03 | [Cinema Analytics](pandas-project-with-graph-main/Cinema_Analytics) | Media & Entertainment |
+| 04 | [Education Analytics](pandas-project-with-graph-main/Education_Analytics) | Education |
+| 05 | [Energy Analytics](pandas-project-with-graph-main/Energy_Analytics) | Energy & Utilities |
+| 06 | [Healthcare Analytics](pandas-project-with-graph-main/Healthcare_Analytics) | Healthcare |
+| 07 | [Hospitality Analytics](pandas-project-with-graph-main/Hospitality_Analytics) | Hospitality |
+| 08 | [Manufacturing Analytics](pandas-project-with-graph-main/Manufacturing_Analytics) | Manufacturing |
+| 09 | [Real Estate Analytics](pandas-project-with-graph-main/Real_Estate_Analytics) | Real Estate |
+| 10 | [Travel Analytics](pandas-project-with-graph-main/Travel_Analytics) | Travel & Tourism |
+
+**Example: Agriculture Analytics**
+
+| Item | Details |
+|------|---------|
+| Input files | `farms.csv`, `harvest_records.csv` |
+| Join key | `farm_id` |
+| Key measure | `revenue` |
+| Analyzed by | `crop_type`, `district`, `farm_id`, `harvest_date` |
+
+---
+
+## The 30 Business Scenarios
+
+Each project follows the same scenario framework, applied to its own domain data.
+
+| Group | No. | Scenario | Graph |
+|-------|:---:|----------|-------|
+| **Data Profiling** | Q1 | Overview: shape, columns, data types, samples | Bar |
+| | Q7 | Missing values per column | Bar |
+| | Q8 | Duplicate check: unique vs duplicate rows | Pie |
+| | Q9 | Distribution and descriptive statistics | Histogram |
+| | Q10 | Outlier detection using the IQR method | Box plot |
+| **Category Analysis** | Q2 | Record count by category | Bar |
+| | Q3 | Total by category | Bar |
+| | Q4 | Average by category | Bar |
+| | Q13 | Percentage share of total | Pie |
+| | Q15 | Category ranking | Bar |
+| | Q25 | Top 5 categories by share | Pie |
+| | Q28 | Highest vs lowest category | Bar |
+| **Ranking & Segmentation** | Q5 | Top 10 records | Bar |
+| | Q6 | Bottom 10 records | Bar |
+| | Q16 | Low / Medium / High value segments | Bar |
+| | Q18 | Top 15 entities by total | Bar |
+| | Q19 | Most frequent entities | Bar |
+| | Q29 | Above-average records by category | Bar |
+| **Time Series** | Q11 | Monthly trend | Line |
+| | Q12 | Yearly trend | Line |
+| | Q14 | Cumulative trend over time | Line |
+| | Q24 | Monthly trend per category | Multi-line |
+| **Multi-Table Analysis** | Q17 | Cross-tab pivot of two dimensions | Grouped bar |
+| | Q20 | Inner join and aggregation | Bar |
+| | Q21 | Row counts before and after the join | Bar |
+| | Q22 | Left join coverage: matched vs unmatched | Pie |
+| | Q23 | Average by category after joining | Bar |
+| **Statistics & Reporting** | Q26 | Correlation matrix of numeric columns | Heatmap |
+| | Q27 | KPI summary: total, average, minimum, maximum | Bar |
+| | Q30 | Final business report by category | Bar |
 
 ---
 
 ## Core Concepts Demonstrated
 
-### Data Analysis with Pandas
+### Pandas and NumPy
 
 | Category | Operations |
 |----------|------------|
-| **Data Loading** | `read_csv()`, `read_excel()`, `head()`, `info()`, `describe()` |
-| **Data Cleaning** | `isnull()`, `fillna()`, `dropna()`, `drop_duplicates()`, `astype()` |
-| **Selection & Filtering** | `loc[]`, `iloc[]`, boolean indexing, `query()` |
-| **Transformation** | `apply()`, `map()`, `rename()`, derived columns, `pd.to_datetime()` |
-| **Aggregation** | `groupby()`, `agg()`, `pivot_table()`, `value_counts()` |
-| **Combining Data** | `merge()`, `concat()`, `join()` |
-| **Sorting & Ranking** | `sort_values()`, `nlargest()`, `nsmallest()`, `rank()` |
+| **Loading & Inspection** | `read_csv()`, `shape`, `dtypes`, `head()`, `describe()`, `select_dtypes()` |
+| **Data Quality** | `isna()`, `duplicated()`, IQR outlier detection with `quantile()` |
+| **Aggregation** | `groupby()`, `size()`, `sum()`, `mean()`, named aggregation with `agg()` |
+| **Ranking & Sorting** | `sort_values()`, `nlargest()`, `nsmallest()`, `rank(method='dense')`, `value_counts()` |
+| **Date & Time** | `pd.to_datetime()`, `.dt.year`, `.dt.to_period('M')` |
+| **Reshaping** | `pivot_table()`, `reset_index()`, `set_index()` |
+| **Joins** | `merge()` with inner and left joins, `indicator=True` for join coverage |
+| **Derived Columns** | `cumsum()`, percentage share, `np.select()` for conditional segmentation |
+| **Statistics** | `corr()` for correlation analysis |
 
-### Data Visualization
+### Matplotlib Graphs
 
-| Chart Type | Typical Use |
-|------------|-------------|
-| **Bar Chart** | Comparing categories, such as sales by region or revenue by genre |
-| **Line Chart** | Showing trends over time, such as monthly consumption or yearly bookings |
-| **Pie Chart** | Showing proportions, such as market share or category mix |
-| **Histogram** | Showing distributions, such as prices, scores or costs |
-| **Scatter Plot** | Exploring relationships, such as price vs area or rating vs revenue |
-| **Box Plot** | Finding spread and outliers |
-| **Heatmap** | Showing correlations between numeric variables |
-
----
-
-## Visualizations
-
-> Add screenshots of your best charts here to make the repository more engaging. For example:
-
-<!--
-<p align="center">
-  <img src="images/real_estate_price_by_city.png" width="45%" alt="Real estate prices by city"/>
-  <img src="images/energy_consumption_trend.png" width="45%" alt="Energy consumption trend"/>
-</p>
--->
+| Chart Type | Used For |
+|------------|----------|
+| **Bar Chart** | Category totals, averages, rankings, top and bottom N, KPIs |
+| **Grouped Bar Chart** | Cross-tab comparison of two dimensions |
+| **Line Chart** | Monthly, yearly and cumulative trends |
+| **Pie Chart** | Percentage share, duplicates and join coverage |
+| **Histogram** | Distribution of the key measure |
+| **Box Plot** | Outlier detection |
+| **Heatmap** | Correlation matrix |
 
 ---
 
 ## Sample Code
 
-A typical analysis in this repository looks like this:
+From **Agriculture Analytics, Q30 (Final Business Report)**:
 
 ```python
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("data/properties.csv")
+df2 = pd.read_csv('harvest_records.csv')
 
-# Clean the data
-df = df.dropna(subset=["price"]).drop_duplicates()
+r = (df2.groupby('crop_type')
+        .agg(records=('revenue', 'size'),
+             total=('revenue', 'sum'),
+             average=('revenue', 'mean'),
+             minimum=('revenue', 'min'),
+             maximum=('revenue', 'max'))
+        .sort_values('total', ascending=False))
+print(r)
 
-# Analyze: average property price by city
-avg_price = df.groupby("city")["price"].mean().sort_values(ascending=False)
-
-# Visualize
-avg_price.plot(kind="bar", figsize=(10, 5), color="steelblue")
-plt.title("Average Property Price by City")
-plt.xlabel("City")
-plt.ylabel("Average Price")
+r['total'].plot(kind='bar', figsize=(11, 5), title='Final Business Report')
+plt.xticks(rotation=45)
 plt.tight_layout()
 plt.show()
 ```
-
-> This is an illustrative example. See each project folder for the actual implementation.
 
 ---
 
@@ -154,8 +191,8 @@ plt.show()
 |-----------|------------|
 | Language | Python 3.8+ |
 | Data Analysis | pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
-| Development Environment | Jupyter Notebook / PyCharm / VS Code |
+| Visualization | Matplotlib |
+| Environment | Jupyter Notebook |
 
 ---
 
@@ -178,25 +215,18 @@ python -m venv venv
 source venv/bin/activate        # On Windows: venv\Scripts\activate
 
 # Install dependencies
-pip install pandas numpy matplotlib seaborn notebook
+pip install pandas numpy matplotlib notebook
 ```
 
 ### Run a Project
-
-Go to any project folder and run its script or notebook. For example:
-
-```bash
-cd pandas-project-with-graph-main/Energy_Analytics
-python <script_name>.py
-```
-
-Or launch Jupyter and open the project notebook:
 
 ```bash
 jupyter notebook
 ```
 
-> **Note:** The projects can also be run in **Google Colab** without any local setup.
+Open any project folder, for example `Agriculture_Analytics`, and open its notebook, such as `Agriculture_Analytics_Pandas_DataFrame_Graph.ipynb`. Then choose **Run All**. Each scenario prints its result and draws its graph.
+
+> **Note:** The notebooks read their CSV files using relative paths, so start Jupyter from the repository and open each notebook from its own folder. The graphs are created when the notebook runs.
 
 ---
 
@@ -207,6 +237,9 @@ pandas-project-with-graph-main/
 ├── README.md
 └── pandas-project-with-graph-main/
     ├── Agriculture_Analytics/
+    │   ├── Agriculture_Analytics_Pandas_DataFrame_Graph.ipynb
+    │   ├── farms.csv
+    │   └── harvest_records.csv
     ├── Automotive_Analytics/
     ├── Cinema_Analytics/
     ├── Education_Analytics/
@@ -218,38 +251,38 @@ pandas-project-with-graph-main/
     └── Travel_Analytics/
 ```
 
-Each project folder contains its dataset, the analysis code and the generated visualizations.
+Each project folder contains one analysis notebook and its two input CSV files.
 
 ---
 
 ## Typical Workflow
 
-Every project follows a consistent exploratory data analysis pipeline:
-
 ```mermaid
 flowchart LR
-    A[Raw Data] --> B[Load with Pandas]
-    B --> C[Clean and Prepare]
-    C --> D[Analyze]
-    D --> E[Visualize]
-    E --> F[Business Insights]
+    A[Two CSV Datasets] --> B[Load and Profile]
+    B --> C[Check Data Quality]
+    C --> D[Aggregate and Rank]
+    D --> E[Join and Trend Analysis]
+    E --> F[Graph Each Result]
+    F --> G[Final Business Report]
 ```
 
-1. **Load:** read the dataset into a pandas DataFrame and inspect its structure.
-2. **Clean:** handle missing values, fix data types and remove duplicates.
-3. **Analyze:** group, aggregate and compare data to answer business questions.
-4. **Visualize:** build charts that make patterns and trends easy to see.
-5. **Conclude:** summarize the key findings as business insights.
+1. **Load and profile:** read both CSV files, convert date columns and inspect structure.
+2. **Check data quality:** missing values, duplicates, distributions and outliers.
+3. **Analyze:** category totals, averages, rankings, segments and time trends.
+4. **Join:** combine the two datasets and analyze the merged result.
+5. **Visualize:** plot every result with the chart type that suits it.
+6. **Report:** summarize KPIs and produce a final category-level business report.
 
 ---
 
 ## Roadmap
 
-- [ ] Add chart screenshots and key findings to each project folder
-- [ ] Add interactive dashboards using **Plotly** or **Streamlit**
-- [ ] Include a `requirements.txt` file for one-step setup
-- [ ] Add statistical analysis (hypothesis testing, correlation analysis)
-- [ ] Extend selected projects with simple predictive models using **scikit-learn**
+- [ ] Save each graph as an image file and show the key charts in this README
+- [ ] Add a short written insight below each scenario's graph
+- [ ] Add a `requirements.txt` file for one-step setup
+- [ ] Add axis labels and consistent styling to every chart
+- [ ] Build interactive dashboards using **Plotly** or **Streamlit**
 
 ---
 
